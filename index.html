@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BH Amanhã?</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="https://png.pngtree.com/png-vector/20230912/ourmid/pngtree-realistic-balloons-birthday-background-png-image_10024287.png" type="image/png">
+
+  <style>
+    body {
+      /* Imagem de fundo */
+      background-image: url('https://ecommerce.cdn.genera.com.br/uploads/2020/09/aniversario-genera-10-anos.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+
+      font-family: "Poppins", sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      color: white;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+    }
+
+    .container {
+      text-align: center;
+      background-color: rgba(0,0,0,0.3);
+      padding: 30px 40px;
+      border-radius: 15px;
+    }
+
+    h2 {
+      font-size: 2em;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 1.5em;
+      margin-bottom: 30px;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    button {
+      padding: 12px 30px;
+      font-size: 1.1em;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    #sim {
+      background-color: #128029;
+      color: white;
+    }
+
+    #sim:hover {
+      background-color: #0FBF35;
+      transform: scale(1.1);
+    }
+
+    #nao {
+      background-color: #D11717;
+      color: white;
+      position: relative;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Bom dia Giovane :)</h2>
+    <p>🎉 Amanhã (11/11) é meu aniversário! 🥳</p>
+    <h1>BH Amanhã?</h1>
+    <br>
+    <br>
+    <div class="buttons">
+      <button id="sim">Sim</button>
+      <button id="nao">Não</button>
+    </div>
+  </div>
+
+  <script>
+    const btnNao = document.getElementById("nao");
+    const btnSim = document.getElementById("sim");
+
+    // Botão "Não" se move ao passar o mouse
+    btnNao.addEventListener("mouseover", () => {
+      const x = Math.random() * (window.innerWidth - btnNao.offsetWidth);
+      const y = Math.random() * (window.innerHeight - btnNao.offsetHeight);
+      btnNao.style.position = "absolute";
+      btnNao.style.left = `${x}px`;
+      btnNao.style.top = `${y}px`;
+    });
+
+    // Botão "Sim" redireciona para sim.html
+    btnSim.addEventListener("click", () => {
+      window.location.href = "sim.html";
+    });
+  </script>
+</body>
+</html>
